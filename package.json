@@ -1,0 +1,25 @@
+{
+  "name": "nextjs-go-demo",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "start:go-server": "next start --experimental-new-server",
+    "format": "prettier --write . && gofmt -w app",
+    "format:check": "prettier --check . && test -z \"$(gofmt -l app)\""
+  },
+  "dependencies": {
+    "@radix-ui/themes": "^3.3.0",
+    "geist": "^1.9.2",
+    "next": "16.5.0",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "prettier": "^3.10.2",
+    "typescript": "latest"
+  }
+}

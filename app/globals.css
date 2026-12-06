@@ -1,0 +1,9 @@
+.radix-themes {
+  --default-font-family: var(--font-geist-sans);
+  --code-font-family: var(--font-geist-mono);
+}
+
+/* Cards: same corner radius as buttons and inputs */
+.radix-themes .rt-Card {
+  --card-border-radius: var(--radius-2);
+}
